@@ -1,0 +1,349 @@
+body {
+  background: #0f2a4a;
+  color: white;
+  font-family: sans-serif;
+  text-align: left;
+}
+
+.profil {
+  display: flex;
+  align-items: left;
+  justify-content: flex-start;
+  width: fit-content; 
+  gap: 30px;
+}
+.infos {
+  width: 400px;
+  padding-top: 50px;
+  margin-left: 0;
+}
+
+.photo-profil {
+  width: 240px;
+  height: 240px;
+  border-radius: 60%;
+  object-fit: cover;
+}
+
+.skill {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 15px auto;
+  text-align: left;
+}
+
+.skill p {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 5px 0;
+  color: white;
+  font-weight: bold;
+}
+
+.bar {
+  background: #b0adad;
+  height: 15px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 20px;
+}
+
+.html { width: 70%; background: #e96228; }
+.css { width: 50%; background: #2965f1; }
+.js { width: 40%; background: #f7df1e; }
+.h1 {
+  text-align: center;
+  width: 100%;
+  margin: 0 auto;
+  display: block;
+}
+#signature {
+  font-style: italic;
+}
+.citation {
+  border-left: 4px solid #ff00a6; 
+  padding-left: 10px;
+  margin: 20px 0;
+  text-align: left;
+}
+.icone {
+  position: fixed;
+  top: 20px;
+  right: 20px;    
+}
+.gimage {
+  gap: 20px;
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  height: auto;
+}
+.titre_affiche {
+  text-align: center;
+  color: white;
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.affiche {
+  display: flex;
+  justify-content: center;
+  gap: 25px; /* espace entre les 2 images */
+  flex-wrap: wrap; /* passe en dessous sur téléphone */
+  padding: 20px;
+}
+
+.gimage {
+  width: 420px;
+  border-radius: 20px;
+  overflow: hidden; /* pour que l'image garde l'arrondi */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: white;
+}
+
+.gimage img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Effet quand on passe la souris */
+.gimage:hover {
+  transform: scale(1.05); /* grossit un peu */
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+.titre_video {
+  display: block;
+  text-align: center;
+  color: white;
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.video {
+  display: block;
+  margin: 0 auto; 
+  transform: scale(1.05); /* grossit un peu */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+.contacter {
+  text-align: left;
+  font-size: 18px;
+  margin-top: 20px;
+  color: rgb(255, 242, 65);
+}
+
+
+
+
+.contact-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.contact-box {
+  width: 420px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* C'EST ICI QUE ÇA VA À GAUCHE */
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.contact-infos {
+  color: white;
+  max-width: 400px;
+  padding-top: 50px;
+}
+
+.contact-infos h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.contact-infos p {
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  margin-top: 20px;
+  background: #25D366;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.header-company {
+  text-align: center; /* centre le titre */
+  padding: 30px 10px;
+}
+
+.header-company h1 {
+  color: white;
+  font-size: 42px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+/* Les 3 liens en onglets horizontaux */
+.onglets {
+  display: flex;
+  justify-content: center; /* centre les onglets */
+  gap: 60px; /* espace entre les onglets */
+  flex-wrap: wrap;
+}
+
+.onglets a {
+  text-decoration: none;
+  color: white;
+  background: #0a2540;
+  padding: 12px 28px;
+  border-radius: 30px; /* forme pilule / onglet */
+  font-size: 18px;
+  font-weight: bold;
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: 0.3s;
+}
+
+.onglets a:hover {
+  background: #007bff;
+  transform: translateY(-3px);
+}
+.glowing {
+  display: block;
+  text-align: center;
+  margin: 20px auto;
+  width: 700px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+.titre-prix {
+  text-align: center;
+  color: white;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.tableau-prix {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden; /* pour garder les coins arrondis */
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+  font-size: 18px;
+}
+
+/* L'en-tête colorée */
+.tableau-prix thead th {
+  background: #007bff;
+  color: white;
+  padding: 18px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Les cellules */
+.tableau-prix tbody td {
+  padding: 16px 20px;
+  text-align: center;
+  color: #222;
+}
+
+/* Une ligne sur deux en gris clair */
+.tableau-prix tbody tr:nth-child(even) {
+  background: #f0f0f0;
+}
+
+/* Effet quand tu passes la souris */
+.tableau-prix tbody tr:hover {
+  background: #d6eaff;
+}
+
+.note {
+  text-align: center;
+  color: white;
+  margin-top: 15px;
+  font-style: italic;
+}
+.bye {
+  display: block;
+  text-align: center;
+  margin: 20px auto;
+  width: 700px;
+  height: 100px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+/* --- POUR LE JAVASCRIPT --- */
+.fill {
+  transition: width 1.5s ease;
+}
+
+#btnHaut {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: none;
+  padding: 12px 15px;
+  border-radius: 50%;
+  border: none;
+  background: #007bff;
+  font-size: 20px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.contact-box input,
+.contact-box textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.contact-box textarea { height: 120px; }
+.contact-box button {
+  background: #007bff;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.contact-box button:hover { background: #0056b3; }
+.contact-box h2 { color: #222; }
+
+.citation {
+  color: white;
+  font-size: 20px;
+  font-style: italic;
+}
